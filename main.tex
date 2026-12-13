@@ -1,0 +1,149 @@
+\documentclass[12pt,a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{array}
+\usepackage{fontspec} % requires XeLaTeX or LuaLaTeX
+
+% ---------- Fonts ----------
+% Carlito is metrically compatible with Calibri (used in the source CV)
+% and is free/open, so it renders an almost identical layout.
+% Must compile with XeLaTeX or LuaLaTeX (not pdflatex) for fontspec to work.
+\setmainfont{Carlito}
+
+% ---------- Colors ----------
+\definecolor{rulegray}{RGB}{120,120,120}
+
+% ---------- Section formatting ----------
+\titleformat{\section}
+  {\Large\bfseries}
+  {}
+  {0pt}
+  {}
+  [\color{rulegray}\titlerule]
+\titlespacing{\section}{0pt}{12pt}{8pt}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries}
+  {}
+  {0pt}
+  {}
+\titlespacing{\subsection}{0pt}{10pt}{2pt}
+
+% ---------- Lists ----------
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt, parsep=0pt}
+
+% ---------- Hyperlinks ----------
+\hypersetup{
+  colorlinks=true,
+  urlcolor=black,
+  linkcolor=black
+}
+
+% ---------- No page numbers ----------
+\pagestyle{empty}
+
+% ---------- Document ----------
+\begin{document}
+
+% ===== Header =====
+\noindent
+\begin{minipage}[b]{0.5\textwidth}
+  {\Huge \bfseries Amartya Saran}
+\end{minipage}%
+\begin{minipage}[b]{0.5\textwidth}
+  \raggedleft
+  \href{mailto:amartyasaran@gmail.com}{amartyasaran@gmail.com}, +44 74040 06983
+\end{minipage}
+
+\vspace{4pt}
+
+% ===== Education =====
+\section*{Research Interest}
+I study how large-scale brain networks support memory and language, and how they fail in ageing and Alzheimer's disease. I use network neuroscience methods, including edge-centric and graph-based connectivity analysis of resting-state fMRI. I aim to build individual-level, interpretable models that explain which cognitive function a disrupted network carries.
+
+\section*{Education}
+\subsection*{MSc Cognitive Neuroimaging and Data Science, University of Birmingham (2027 Expected)}
+\begin{itemize}
+  \item Course Modules: Cognitive Neuroscience Methods and Applications; Data Science for Brain and Behaviour; Magnetic Resonance Imaging in Cognitive Neuroscience; Mind, Brain and Models; Proposing Research in Psychology and Research Methods \& Skills in Psychology
+  \item Research: Network neuroscience methods for analysing brain dynamics in healthy ageing \& dementia. Working with Dr. Enrico Amico \& Dr. Magda Chechlacz
+\end{itemize}
+
+\subsection*{B.Tech Computer Science \& Engineering, Bennett University (2022--2026)}
+\begin{itemize}
+  \item CGPA - 8.48/10
+  \item Course Modules: Engineering Calculus; Electromagnetics; Computational Thinking and Programming; Linear Algebra and ODE; Discrete Mathematical Structures; Mechanics; Probability and Statistics; Machine Learning and Deep Learning
+\end{itemize}
+
+% ===== Research Experience =====
+\section*{Research Experience}
+\subsection*{Undergraduate Thesis, Bennett University (January 2025--July 2026)}
+\begin{itemize}
+  \item Supervisor: Dr Anuj K. Bharti. Analysed ADNI resting-state fMRI to study default mode network (DMN) dysfunction in Alzheimer's disease.
+\item Showed that node-level graph metrics classify at chance (ROC-AUC 0.52), while a stable set of edges separates AD from controls (ROC-AUC 0.69), with leakage-free cross-validation and bootstrap validation.
+\item Published in Scientific Reports (2026); presented at SfN Neuroscience 2026.
+\end{itemize}
+
+\subsection*{Research Intern, Georgia Institute of Technology, Atlanta (August 2025--January 2026)}
+\begin{itemize}
+  \item Built a deep learning model (CNN + Mamba layers) to predict heart arrhythmias (ventricular tachycardia) from ECG signals, 60 seconds before they happen.
+  \item Achieved strong accuracy (ROC-AUC 0.992, 99.1\% sensitivity) on a public arrhythmia dataset, while keeping the model small and fast (under 0.5M parameters, ~2ms per prediction).
+  \item Made the model interpretable by analyzing its internal patterns, so predictions aren’t just a black box.
+\end{itemize}
+
+\subsection*{Research Intern, IIT-Indore Drishti CPS Foundation (October 2023--September 2024)}
+\begin{itemize}
+  \item Designed NLP and generative-AI–driven data workflows that reduced legal research time by 50\%.
+  \item Developed automated retrieval \& analysis tools, increasing precision and processing speed.
+\end{itemize}
+
+% ===== Additional experience =====
+\section*{Publications}
+
+\subsection*{Edge centric dysfunction of default mode network in Alzheimer’s disease using resting state fMRI }
+\begin{itemize}
+  \item Saran, A., Bharti, A.K., Sayeed, M.A. et al. Edge centric dysfunction of default mode network in Alzheimer’s disease using resting state fMRI. Sci Rep (2026). https://doi.org/10.1038/s41598-026-70547-w
+\end{itemize}
+\subsection*{A Comparative Analysis of Zero-Shot Rhetorical Role Classification in Legal Domain}
+\begin{itemize}
+    \item A. Saran, S. Shukla and T. Ahmed, "A comparative analysis of zero-shot rhetorical role classification in legal domain," International Conference on AI and the Digital Economy (CADE 2024), Hybrid Conference, Venice, Italy, 2024, pp. 137-142, doi: 10.1049/icp.2024.2542.
+\end{itemize}
+
+\section*{Conferences \& Awards}
+\subsection*{Society for Neuroscience (SfN)'s Neuroscience 2026}
+\begin{itemize}
+    \item Presented poster on ``Edge centric dysfunction of DMN in Alzheimer's disease".
+    \item Awarded with Trainee Professional Development Award (TPDA).
+\end{itemize}
+\subsection*{Computational and Systems Neuroscience (Cosyne 2026)}
+\begin{itemize}
+    \item Awarded with New Attendees Travel Grant
+\end{itemize}
+\subsection*{Brain, Computation and Learning (BCL5) at Indian Institute of Science, 2025}
+\begin{itemize}
+    \item Travel support had been granted.
+\end{itemize}
+
+\section*{Certifications (CITI Program)}
+\begin{itemize}
+  \item Group 3 IRB Members | Nov 2025 -- Nov 2028
+  \item GCP -- Social and Behavioral Research Best Practices for Clinical Research | Oct 2025 -- Oct 2028
+  \item Health Information Privacy and Security (HIPS) for Biomedical Research Investigators | Oct 2025 -- Oct 2028
+  \item Artificial Intelligence: The Impact on Academic and Research Integrity | Oct 2025
+  \item Artificial Intelligence (AI) and Human Subject Protections | Oct 2025
+\end{itemize}
+
+
+% ===== Additional skills & interests =====
+\section*{Skills}
+\begin{itemize}
+  \item \textbf{Neuroimaging tools:} SPM, FSL, CONN, DPABI, MarsBaR, Nilearn; atlases: AAL3
+  \item \textbf{Programming:} Python (advanced), MATLAB, Bash, C++
+  \item \textbf{ML and data tools:} PyTorch, TensorFlow, scikit-learn, Git, Docker, Linux
+\end{itemize}
+\end{document}
