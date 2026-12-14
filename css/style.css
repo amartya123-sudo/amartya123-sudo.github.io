@@ -17,38 +17,6 @@
   --mono: "JetBrains Mono", "SF Mono", Menlo, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #14181a;
-    --bg-alt: #1b2022;
-    --ink: #eceae4;
-    --ink-soft: #b7beC2;
-    --ink-faint: #767f84;
-    --line: #2a3134;
-    --accent: #6fc2ba;
-    --accent-soft: #6fc2ba22;
-    --accent-2: #b3a1e6;
-    --accent-2-soft: #b3a1e622;
-    --card-bg: #1b2124;
-    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
-  }
-}
-
-:root[data-theme="dark"] {
-  --bg: #14181a;
-  --bg-alt: #1b2022;
-  --ink: #eceae4;
-  --ink-soft: #b7beC2;
-  --ink-faint: #767f84;
-  --line: #2a3134;
-  --accent: #6fc2ba;
-  --accent-soft: #6fc2ba22;
-  --accent-2: #b3a1e6;
-  --accent-2-soft: #b3a1e622;
-  --card-bg: #1b2124;
-  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
-}
-
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
